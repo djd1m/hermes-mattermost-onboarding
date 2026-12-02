@@ -1,0 +1,6 @@
+{
+  "caller_profile": "my-coordinator",
+  "channel_ids": ["aaaaaaaaaaaaaaaaaaaaaaaaaa"],
+  "targets": ["team-product", "team-research", "team-engineer", "team-reviewer", "team-knowledge", "team-publisher", "team-ops"],
+  "max_pending": 3
+}

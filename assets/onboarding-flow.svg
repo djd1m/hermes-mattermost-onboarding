@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1040" width="720" height="1040" role="img" aria-labelledby="onboarding-title onboarding-description">
+  <title id="onboarding-title">Как бот Hermes становится рабочим собеседником в Mattermost</title>
+  <desc id="onboarding-description">Сначала мастер определяет установку и профиль, затем проверяет бота, команду, канал и разрешённого пользователя. После резервной копии настраивает ответы без упоминания и треды. По выбору подключается локальная команда коллег. Далее применяется конфигурация и проверяется настоящая переписка. Только успешная сквозная проверка приводит к принятому результату; замечания возвращают к исправлению и повторной проверке. Все этапы и ветви видны без анимации.</desc>
+  <style>
+    svg { --paper:#0c141b; --panel:#14212c; --ink:#f2f6f7; --muted:#a8becd; --line:#496172; --route:#62d5f7; --optional:#f0c466; --success:#a8e876; --repair:#ff967d; background:var(--paper); font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    .paper { fill:var(--paper); }
+    .node { fill:var(--panel); stroke:var(--line); stroke-width:2; }
+    .optional-node { stroke:var(--optional); stroke-dasharray:8 6; }
+    .gate { stroke:var(--route); }
+    .success-node { stroke:var(--success); }
+    text { fill:var(--ink); text-anchor:middle; font-size:24px; }
+    .title { font-size:34px; font-weight:700; letter-spacing:-.4px; }
+    .heading { font-size:24px; font-weight:650; }
+    .caption { fill:var(--muted); font-size:20px; }
+    .edge { fill:none; stroke:var(--route); stroke-width:2.5; stroke-linejoin:round; }
+    .optional-edge { stroke:var(--optional); stroke-dasharray:7 6; }
+    .success-edge { stroke:var(--success); }
+    .repair-edge { stroke:var(--repair); }
+    .arrow { fill:var(--route); }
+    .optional-arrow { fill:var(--optional); }
+    .success-arrow { fill:var(--success); }
+    .repair-arrow { fill:var(--repair); }
+    .optional-label { fill:var(--optional); font-size:20px; }
+    .success-label { fill:var(--success); font-size:20px; }
+    .repair-label { fill:var(--repair); font-size:20px; }
+    .runner { fill:var(--route); stroke:var(--paper); stroke-width:3; opacity:0; }
+    .forward { animation:onboarding-forward 14s linear infinite; }
+    .accepted { fill:var(--success); animation:onboarding-accepted 14s linear infinite; }
+    .retry { fill:var(--repair); animation:onboarding-retry 14s linear infinite; }
+    @keyframes onboarding-forward {
+      0%,1% { transform:translate(360px,198px); opacity:0; }
+      2% { transform:translate(360px,201px); opacity:1; }
+      8% { transform:translate(360px,225px); opacity:1; }
+      9% { transform:translate(360px,228px); opacity:0; }
+      10% { transform:translate(360px,312px); opacity:0; }
+      11% { transform:translate(360px,315px); opacity:1; }
+      17% { transform:translate(360px,339px); opacity:1; }
+      18% { transform:translate(360px,342px); opacity:0; }
+      19% { transform:translate(360px,426px); opacity:0; }
+      20% { transform:translate(360px,429px); opacity:1; }
+      26% { transform:translate(360px,453px); opacity:1; }
+      27% { transform:translate(360px,456px); opacity:0; }
+      28% { transform:translate(360px,540px); opacity:0; }
+      29% { transform:translate(360px,543px); opacity:1; }
+      35% { transform:translate(360px,567px); opacity:1; }
+      36% { transform:translate(360px,570px); opacity:0; }
+      37% { transform:translate(360px,654px); opacity:0; }
+      38% { transform:translate(360px,657px); opacity:1; }
+      44% { transform:translate(360px,681px); opacity:1; }
+      45%,100% { transform:translate(360px,684px); opacity:0; }
+    }
+    @keyframes onboarding-accepted {
+      0%,49% { transform:translate(360px,809px); opacity:0; }
+      50% { transform:translate(360px,814px); opacity:1; }
+      63% { transform:translate(360px,868px); opacity:1; }
+      64%,100% { transform:translate(360px,874px); opacity:0; }
+    }
+    @keyframes onboarding-retry {
+      0%,67% { transform:translate(108px,741px); opacity:0; }
+      68% { transform:translate(103px,741px); opacity:1; }
+      71% { transform:translate(56px,741px); opacity:1; }
+      94% { transform:translate(56px,269px); opacity:1; }
+      98% { transform:translate(103px,269px); opacity:1; }
+      99%,100% { transform:translate(108px,269px); opacity:0; }
+    }
+    @media (prefers-color-scheme:light) {
+      svg { --paper:#f3f7fa; --panel:#ffffff; --ink:#142936; --muted:#496373; --line:#91a7b5; --route:#00789b; --optional:#936000; --success:#36720e; --repair:#b64227; }
+    }
+    @media (prefers-reduced-motion:reduce) { .runner { animation:none; opacity:0; } }
+  </style>
+  <defs>
+    <marker id="route-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="arrow" d="M0 0 8 4 0 8Z"/></marker>
+    <marker id="optional-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="optional-arrow" d="M0 0 8 4 0 8Z"/></marker>
+    <marker id="success-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="success-arrow" d="M0 0 8 4 0 8Z"/></marker>
+    <marker id="repair-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="repair-arrow" d="M0 0 8 4 0 8Z"/></marker>
+  </defs>
+  <rect class="paper" width="720" height="1040" rx="20"/>
+  <text class="title" x="360" y="49">Hermes → Mattermost</text>
+  <text class="caption" x="360" y="81">От созданного бота к проверенной работе</text>
+
+  <!-- The graph is complete without animation. Dots illustrate routes, not live status. -->
+  <g id="algorithm">
+    <path class="edge" d="M360 194V230" marker-end="url(#route-arrow)"/>
+    <path class="edge" d="M360 308V344" marker-end="url(#route-arrow)"/>
+    <path class="edge" d="M360 422V458" marker-end="url(#route-arrow)"/>
+    <path class="edge" d="M360 536V572" marker-end="url(#route-arrow)"/>
+    <path class="edge" d="M360 650V686" marker-end="url(#route-arrow)"/>
+    <path class="edge optional-edge" d="M610 383H664V611H610" marker-end="url(#optional-arrow)"/>
+    <path class="edge success-edge" d="M360 804V878" marker-end="url(#success-arrow)"/>
+    <path class="edge repair-edge" d="M110 741H56V269H110" marker-end="url(#repair-arrow)"/>
+
+    <rect class="node" x="110" y="116" width="500" height="78" rx="14"/>
+    <text class="heading" x="360" y="148">1. Выбрать правильного агента</text>
+    <text class="caption" x="360" y="177">Docker или native · подтверждённый профиль</text>
+
+    <rect class="node" x="110" y="230" width="500" height="78" rx="14"/>
+    <text class="heading" x="360" y="262">2. Проверить бота и канал</text>
+    <text class="caption" x="360" y="291">Токен · команда · канал · доступ человека</text>
+
+    <rect class="node" x="110" y="344" width="500" height="78" rx="14"/>
+    <text class="heading" x="360" y="376">3. Сохранить и настроить</text>
+    <text class="caption" x="360" y="405">Резервная копия · без упоминаний · треды</text>
+
+    <rect class="node optional-node" x="110" y="458" width="500" height="78" rx="14"/>
+    <text class="heading" x="360" y="490">4. Подключить коллег — по выбору</text>
+    <text class="caption" x="360" y="519">Явные адресаты · квитанции · защита от циклов</text>
+
+    <rect class="node" x="110" y="572" width="500" height="78" rx="14"/>
+    <text class="heading" x="360" y="604">5. Применить в работающем Hermes</text>
+    <text class="caption" x="360" y="633">Перечитать профиль · проверить подключение</text>
+
+    <rect class="node gate" x="110" y="686" width="500" height="118" rx="14"/>
+    <text class="heading" x="360" y="719">6. Проверить реальную переписку</text>
+    <text class="caption" x="360" y="747">Сообщение → тред → продолжение контекста</text>
+    <text class="caption" x="360" y="773">Коллега → квитанция → итог, если включён</text>
+    <text class="caption" x="360" y="794">queued ещё не означает результат</text>
+
+    <rect class="node success-node" x="110" y="878" width="500" height="86" rx="14"/>
+    <text class="heading" x="360" y="913">Подключение принято</text>
+    <text class="caption" x="360" y="943">Работающий канал и проверенный результат</text>
+
+    <text class="optional-label" x="690" y="498" transform="rotate(90 690 498)">Без делегирования</text>
+    <text class="repair-label" x="28" y="505" transform="rotate(-90 28 505)">Исправить → повторить проверки</text>
+    <text class="success-label" x="491" y="848">Проверки пройдены</text>
+    <text class="caption" x="360" y="1010">Файлы установлены ≠ результат принят</text>
+  </g>
+  <g aria-hidden="true">
+    <circle class="runner forward" r="6"/>
+    <circle class="runner accepted" r="6"/>
+    <circle class="runner retry" r="6"/>
+  </g>
+</svg>

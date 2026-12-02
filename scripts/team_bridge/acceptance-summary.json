@@ -1,0 +1,26 @@
+{
+  "adapter_version": "0.1.1",
+  "checked_on": "2026-12-02",
+  "unit_tests": 78,
+  "environments": [
+    "docker_shared_gateway",
+    "native_gateway"
+  ],
+  "native_plugin_admission": true,
+  "live_registered_tools": 2,
+  "technical_e2e": {
+    "human_mattermost_input": true,
+    "local_canonical_teammate": true,
+    "native_receipt_state": "settled",
+    "exact_reply": "DZ_TEAM_LOCAL_OK",
+    "error_present": false,
+    "reply_in_original_thread": true,
+    "user_confirmed": true
+  },
+  "limitations": [
+    "Internal Hermes APIs require compatibility checks for each installed runtime.",
+    "One technical E2E does not accept scale or every task/restart/attachment scenario.",
+    "Coordinator autowake after its turn ends is not implemented."
+  ],
+  "identifiers": "Private deployment identifiers omitted; documentation examples are synthetic."
+}

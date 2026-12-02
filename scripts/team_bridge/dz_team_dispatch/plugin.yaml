@@ -1,0 +1,10 @@
+name: dz_team_dispatch
+version: 0.1.1
+description: "Explicit coordinator Mattermost adapter to local canonical Desktop teammate authorities"
+author: djd1m
+kind: standalone
+platforms:
+  - linux
+provides_tools:
+  - dz_team_dispatch
+  - dz_team_status
